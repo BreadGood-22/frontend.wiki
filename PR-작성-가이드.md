@@ -1,1 +1,1 @@
-# PR 작성 가이드
+# Pull Requests
