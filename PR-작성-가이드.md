@@ -1,6 +1,6 @@
 # Pull Requests
 ## 제목
-`[prefix] 해결한 이슈 내용`
+`prefix: 이슈 제목`
 
 ### prefix
 ```
