@@ -1,4 +1,4 @@
-# Pull Requests
+
 ## 제목
 `prefix: 이슈 제목`
 
