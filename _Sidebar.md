@@ -16,4 +16,5 @@
 <li><a href="https://github.com/BreadGood-22/frontend/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1">스프린트 1</a></li>
 <li><a href="https://github.com/BreadGood-22/frontend/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2">스프린트 2</a></li>
 <li><a href="https://github.com/BreadGood-22/frontend/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3">스프린트 3</a></li>
+<li><a href="https://github.com/BreadGood-22/frontend/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4">스프린트 4</a></li>
 </ul>
